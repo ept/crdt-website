@@ -102,6 +102,12 @@ collaborative applications and replicated storage systems:
   (specifically OR-Set with Merkle hash verification) to AI model weight merging,
   dataset deduplication, and agent memory.
 
+* [Pulsify](https://pulsify.cloud) ([GitHub](https://github.com/Gin-Quin/pulsify))
+  is a CRDT framework for TypeScript. Each document is defined by a schema that produces
+  its TypeScript type, runtime validation and binary layout. It supports objects, arrays
+  with move, trees with reparenting, and rich text, with lazy schema migrations. The sync
+  server stores changes as rows in PostgreSQL or SQLite.
+
 ## Byzantine fault tolerant CRDT libraries
 
 * [Hyper Hyper Space](https://www.hyperhyperspace.org/) ([GitHub](https://github.com/hyperhyperspace/hyperhyperspace-core/), [Demo](https://hyperhyper.space)) A secure append-only distributed data layer, using Merkle-ized operational CRDTs for mutability.
