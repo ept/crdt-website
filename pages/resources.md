@@ -53,7 +53,7 @@ permalink: /resources
   (November 2022)
 
 * Russell Brown (Ditto):
-  [Testing CRDTs in Rust, from Theory to Practice](https://www.ditto.live/blog/testing-crdts-in-rust-from-theory-to-practice)
+  [Testing CRDTs in Rust, from Theory to Practice](https://www.ditto.com/blog/testing-crdts-in-rust-from-theory-to-practice)
   (April 2022)
 
 * [Matthew Weidner](https://mattweidner.com/):
