@@ -102,6 +102,8 @@ collaborative applications and replicated storage systems:
   (specifically OR-Set with Merkle hash verification) to AI model weight merging,
   dataset deduplication, and agent memory.
 
+* [fibrine](https://github.com/elcoosp/fibrine) is a CRDT library for Blood (LWW/MV registers, OR-Set, PN-counter, RGA/Fugue text, Merkle range sync) whose merge laws are proven in-language.
+
 ## Byzantine fault tolerant CRDT libraries
 
 * [Hyper Hyper Space](https://www.hyperhyperspace.org/) ([GitHub](https://github.com/hyperhyperspace/hyperhyperspace-core/), [Demo](https://hyperhyper.space)) A secure append-only distributed data layer, using Merkle-ized operational CRDTs for mutability.
