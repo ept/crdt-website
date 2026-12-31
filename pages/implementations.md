@@ -148,7 +148,9 @@ Several distributed databases also have built-in support for CRDTs:
   to enable multi-master replication between geographically distributed
   datacenters.
 
-* [Ditto](https://www.ditto.live) uses CRDTs for data sync between mobile devices.
+* [Ditto](https://www.ditto.com) is an offline-first document database and edge
+  sync platform that uses CRDTs to merge concurrent edits during peer-to-peer
+  and server sync.
 
 * [OrbitDB](https://github.com/orbitdb/orbit-db) is a peer-to-peer database
   built on top of [IPFS](https://ipfs.io/) and CRDTs.
